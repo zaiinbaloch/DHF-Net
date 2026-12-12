@@ -31,7 +31,3 @@ Python 3.13, TensorFlow/Keras 2.21, trained on a Kaggle GPU (NVIDIA Tesla T4). I
 ## Citation
 
 Please cite the paper (reference to be added after publication).
-
-## Licence
-
-Add a licence before publishing (for example MIT for the code and CC BY 4.0 for the manifest).
